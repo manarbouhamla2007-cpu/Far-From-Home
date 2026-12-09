@@ -1,0 +1,19 @@
+html {
+    font-size: medium;
+}
+body{
+    background-color: #FAF6EE;
+    color: #1e1e1e;
+}
+h1,h2{
+    font-family: "Fraunces", Georgia, serif; font-weight: 700;
+}
+p{
+    font-family: "Newsreader", Georgia, serif; font-weight: 400;
+}
+blockquote p{
+    font-family: "Homemade Apple", Georgia, serif; font-weight: 700;
+}
+html{
+    background-image: -moz-element();
+}
